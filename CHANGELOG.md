@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.6.3](https://github.com/davidnoyes/qnap-lego-cert/compare/v0.6.2...v0.6.3) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** bump github.com/go-acme/lego/v5 from 5.6.0 to 5.7.0 in /tools ([#9](https://github.com/davidnoyes/qnap-lego-cert/issues/9)) ([7359552](https://github.com/davidnoyes/qnap-lego-cert/commit/7359552c60a2a9e39cf7c5d2d29402c4214859f8))
+* **deps:** bump github.com/go-acme/lego/v5 from 5.7.0 to 5.8.0 in /tools ([#11](https://github.com/davidnoyes/qnap-lego-cert/issues/11)) ([dde5425](https://github.com/davidnoyes/qnap-lego-cert/commit/dde54252eaf0900baa6fd335998f347a8856f0bb))
+* **deps:** bump github.com/go-acme/lego/v5 from 5.8.0 to 5.8.1 in /tools ([#12](https://github.com/davidnoyes/qnap-lego-cert/issues/12)) ([729ce23](https://github.com/davidnoyes/qnap-lego-cert/commit/729ce230424a782b3799cbc8aa8cbdc4d632036e))
+* **deps:** bump github.com/go-acme/lego/v5 from 5.8.1 to 5.8.2 in /tools ([#13](https://github.com/davidnoyes/qnap-lego-cert/issues/13)) ([759d92d](https://github.com/davidnoyes/qnap-lego-cert/commit/759d92d0c328ef6d3c2fa41f723eb05b5bdf0a16))
+
 ## [0.6.2](https://github.com/davidnoyes/qnap-lego-cert/compare/v0.6.1...v0.6.2) (2026-11-19)
 
 
