@@ -5,7 +5,7 @@ module github.com/davidnoyes/qnap-lego-cert/tools
 
 go 1.26.0
 
-require github.com/go-acme/lego/v5 v5.8.2
+require github.com/go-acme/lego/v5 v5.9.0
 
 require (
 	github.com/cenkalti/backoff/v5 v5.0.3 // indirect
