@@ -2,6 +2,11 @@
 # Shared helpers, sourced by legocert.sh, renew.sh and install-cert.sh.
 # QTS /bin/sh is busybox ash: keep this POSIX.
 
+# Same rules wherever we run (cron, CGI, SSH): in a UTF-8 locale bash orders ranges such
+# as [!-~] by collation, not ASCII, so validate_conf would refuse every valid credential.
+LC_ALL=C
+export LC_ALL
+
 QPKG_NAME=LegoCert
 QPKG_ROOT=$(/sbin/getcfg "$QPKG_NAME" Install_Path -f /etc/config/qpkg.conf)
 CONF="$QPKG_ROOT/legocert.conf"
