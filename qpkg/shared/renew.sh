@@ -215,12 +215,14 @@ status=0
 
 # --- 1. lego --------------------------------------------------------------------
 lego_rc=0
+lego_ran=0
 if [ "$MODE" = normal ] && [ "$AUTO" = 1 ] && [ ! -s "$STORED_CERT" ]; then
 	# Scheduled runs only renew. The first certificate comes from Renew now, so
 	# setting up never triggers an install (and QTS web restart) by surprise.
 	log "no LegoCert certificate yet: use Renew now to get the first one"
 elif [ "$MODE" = normal ]; then
 	log_mark=$(wc -l <"$LOG" 2>/dev/null || echo 0)
+	lego_ran=1
 	run_lego "$DATA" "$ACME_SERVER"
 	lego_rc=$?
 fi
@@ -246,7 +248,7 @@ if [ -s "$STORED_CERT" ] && [ -s "$STORED_KEY" ]; then
 			log "lego's stored certificate has expired; not installing it"
 		fi
 	fi
-elif [ "$MODE" = normal ] && [ "$lego_rc" = 0 ]; then
+elif [ "$lego_ran" = 1 ] && [ "$lego_rc" = 0 ]; then
 	log "[warn] lego succeeded but $STORED_CERT is missing"
 fi
 

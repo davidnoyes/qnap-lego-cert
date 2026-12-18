@@ -277,6 +277,7 @@ check "exit 0" [ "$rc" = 0 ]
 check "lego not called" [ ! -e /tmp/lego_calls ]
 check "nothing installed" [ "$(served_fp)" = "$(fp "$FIX/old.leaf")" ]
 check "log says to use Renew now" grep -q "use Renew now" "$ROOT/log/legocert.log"
+check "no false warning that lego succeeded" sh -c "! grep -q 'lego succeeded but' $ROOT/log/legocert.log"
 check "scheduled run is named as such" grep -q "Scheduled check started" "$ROOT/log/legocert.log"
 "$ROOT/renew.sh"
 check "Renew now gets the first certificate" [ "$(served_fp)" = "$(fp "$FIX/new.leaf")" ]
