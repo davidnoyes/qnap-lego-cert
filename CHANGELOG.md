@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.6.4](https://github.com/davidnoyes/qnap-lego-cert/compare/v0.6.3...v0.6.4) (2026-12-18)
+
+
+### Bug Fixes
+
+* no false "lego succeeded" warning before the first certificate ([#20](https://github.com/davidnoyes/qnap-lego-cert/issues/20)) ([70ec809](https://github.com/davidnoyes/qnap-lego-cert/commit/70ec809fce2d088ae18a9f365558112d0fc63741))
+
 ## [0.6.3](https://github.com/davidnoyes/qnap-lego-cert/compare/v0.6.2...v0.6.3) (2026-12-18)
 
 
