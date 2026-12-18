@@ -1,5 +1,20 @@
 # Changelog
 
+## [0.6.3](https://github.com/davidnoyes/qnap-lego-cert/compare/v0.6.2...v0.6.3) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** bump github.com/go-acme/lego/v5 from 5.6.0 to 5.7.0 in /tools ([#9](https://github.com/davidnoyes/qnap-lego-cert/issues/9)) ([7359552](https://github.com/davidnoyes/qnap-lego-cert/commit/7359552c60a2a9e39cf7c5d2d29402c4214859f8))
+* **deps:** bump github.com/go-acme/lego/v5 from 5.7.0 to 5.8.0 in /tools ([#11](https://github.com/davidnoyes/qnap-lego-cert/issues/11)) ([dde5425](https://github.com/davidnoyes/qnap-lego-cert/commit/dde54252eaf0900baa6fd335998f347a8856f0bb))
+* **deps:** bump github.com/go-acme/lego/v5 from 5.8.0 to 5.8.1 in /tools ([#12](https://github.com/davidnoyes/qnap-lego-cert/issues/12)) ([729ce23](https://github.com/davidnoyes/qnap-lego-cert/commit/729ce230424a782b3799cbc8aa8cbdc4d632036e))
+* **deps:** bump github.com/go-acme/lego/v5 from 5.8.1 to 5.8.2 in /tools ([#13](https://github.com/davidnoyes/qnap-lego-cert/issues/13)) ([759d92d](https://github.com/davidnoyes/qnap-lego-cert/commit/759d92d0c328ef6d3c2fa41f723eb05b5bdf0a16))
+* **deps:** bump github.com/go-acme/lego/v5 from 5.8.2 to 5.9.0 in /tools ([#14](https://github.com/davidnoyes/qnap-lego-cert/issues/14)) ([06064e8](https://github.com/davidnoyes/qnap-lego-cert/commit/06064e89e67185e417cca5490059eece09d32d86))
+* **deps:** bump github.com/go-acme/lego/v5 in /tools ([#16](https://github.com/davidnoyes/qnap-lego-cert/issues/16)) ([73b9030](https://github.com/davidnoyes/qnap-lego-cert/commit/73b9030da123d2194b0a8d24589cf333af6a84d2))
+* **deps:** bump github.com/go-acme/lego/v5 in /tools ([#17](https://github.com/davidnoyes/qnap-lego-cert/issues/17)) ([e6d0842](https://github.com/davidnoyes/qnap-lego-cert/commit/e6d0842cfcd95fe3d0b8ee895879740a3bf9cab8))
+* **deps:** bump github.com/go-acme/lego/v5 in /tools ([#18](https://github.com/davidnoyes/qnap-lego-cert/issues/18)) ([ebbfb40](https://github.com/davidnoyes/qnap-lego-cert/commit/ebbfb404feb664259c52ee2108363e6651792760))
+* scheduled runs no longer reject a valid credential in a UTF-8 locale ([#19](https://github.com/davidnoyes/qnap-lego-cert/issues/19)) ([6a7fa83](https://github.com/davidnoyes/qnap-lego-cert/commit/6a7fa831e581a5feb04310eb199c23b063b0653a))
+
 ## [0.6.2](https://github.com/davidnoyes/qnap-lego-cert/compare/v0.6.1...v0.6.2) (2026-11-19)
 
 
