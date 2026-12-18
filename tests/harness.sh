@@ -252,6 +252,11 @@ check "exit non-zero" [ "$rc" != 0 ]
 check "lego not called" [ ! -e /tmp/lego_calls ]
 check "error notification" syslog_has "type=2 .*configuration problem"
 
+section "11a. the caller's locale doesn't change the validation rules"
+# musl has no locale collation, so the bash failure itself can't show here: check that
+# the scripts pin the C locale whatever cron or an SSH session passes in.
+check "LC_ALL pinned to C" [ "$(LC_ALL=en_US.UTF-8 sh -c ". $ROOT/common.sh; env" | grep '^LC_ALL=')" = "LC_ALL=C" ]
+
 section "11b. fresh install, not set up yet -> quiet"
 reset_box old
 printf 'DOMAIN=%s\nEMAIL=\nCLOUDFLARE_DNS_API_TOKEN=\n' "$DOMAIN" >"$ROOT/legocert.conf"; chmod 600 "$ROOT/legocert.conf"
